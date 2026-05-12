@@ -1,0 +1,308 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Lexend:wght@300;400;500;600;700&display=swap');
+@import url('https://cdn.jsdelivr.net/npm/open-dyslexic@1.0.3/dist/css/open-dyslexic.min.css');
+
+@import "tailwindcss";
+
+:root {
+  /* Day Scheme (Default) */
+  --bg-main: #f8fafc;
+  --bg-card: rgba(255, 255, 255, 0.9);
+  --bg-pill: rgba(0, 0, 0, 0.03);
+  --border-main: rgba(180, 79, 255, 0.1);
+  
+  --purple-primary: #b44fff;
+  --purple-glow: rgba(180, 79, 255, 0.1);
+  --cyan-primary: #00d1db;
+  --pink-primary: #ff2d78;
+  --gold-primary: #f59e0b;
+  
+  --text-main: #0f172a;
+  --text-muted: #64748b;
+  --text-white: #ffffff;
+}
+
+[data-theme='dark'] {
+  /* Night Scheme */
+  --bg-main: #030406;
+  --bg-card: rgba(10, 11, 18, 0.8);
+  --bg-pill: rgba(255, 255, 255, 0.05);
+  --border-main: rgba(255, 255, 255, 0.08);
+  
+  --purple-primary: #b44fff;
+  --purple-glow: rgba(180, 79, 255, 0.5);
+  --cyan-primary: #00f5ff;
+  --pink-primary: #ff2d78;
+  --gold-primary: #ffd700;
+  
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+  --text-white: #ffffff;
+}
+
+body {
+  background-color: var(--bg-main);
+  background-image: 
+    radial-gradient(circle at 50% -20%, var(--purple-glow) 0%, transparent 50%),
+    radial-gradient(circle at 0% 0%, rgba(0, 209, 219, 0.03) 0%, transparent 30%),
+    linear-gradient(var(--border-main) 1px, transparent 1px),
+    linear-gradient(90deg, var(--border-main) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 60px 60px, 60px 60px;
+  color: var(--text-main);
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+  min-height: 100vh;
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+body.dyslexic {
+  font-family: 'OpenDyslexic', 'Lexend', sans-serif !important;
+}
+
+body.dyslexic p, 
+body.dyslexic span, 
+body.dyslexic div, 
+body.dyslexic button, 
+body.dyslexic h1, 
+body.dyslexic h2, 
+body.dyslexic h3 {
+  font-family: 'OpenDyslexic', 'Lexend', sans-serif !important;
+  letter-spacing: 0.05em !important;
+  word-spacing: 0.1em !important;
+}
+
+.font-orbitron {
+  font-family: 'Orbitron', sans-serif;
+  letter-spacing: 0.08em;
+}
+
+.neon-text-purple {
+  color: var(--purple-primary);
+  text-shadow: 0 0 20px var(--purple-glow), 0 0 40px rgba(180, 79, 255, 0.2);
+}
+
+.neon-text-cyan {
+  color: var(--cyan-primary);
+  text-shadow: 0 0 20px var(--cyan-glow), 0 0 40px rgba(0, 245, 255, 0.2);
+}
+
+.neon-text-gold {
+  color: var(--gold-primary);
+  text-shadow: 0 0 20px rgba(255, 215, 0, 0.4);
+}
+
+.glass-card {
+  background: var(--bg-card);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--border-main);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+[data-theme='dark'] .glass-card {
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+.glass-card:hover {
+  border-color: var(--purple-primary);
+  box-shadow: 0 20px 60px rgba(180, 79, 255, 0.1);
+}
+
+.card-gradient-purple {
+  background: linear-gradient(135deg, var(--bg-card), rgba(180, 79, 255, 0.05));
+}
+
+.card-gradient-cyan {
+  background: linear-gradient(135deg, var(--bg-card), rgba(0, 245, 255, 0.05));
+}
+
+.glass-card-purple {
+  background: rgba(180, 79, 255, 0.08);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(180, 79, 255, 0.3);
+}
+
+.glass-card-cyan {
+  background: rgba(0, 245, 255, 0.08);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(0, 245, 255, 0.3);
+}
+
+.btn-cyber {
+  position: relative;
+  background: var(--purple-primary);
+  color: white;
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+  overflow: hidden;
+  box-shadow: 0 0 30px var(--purple-glow);
+}
+
+.btn-cyber:hover {
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: 0 0 50px var(--purple-glow);
+  filter: brightness(1.1);
+}
+
+.btn-cyber:active {
+  transform: translateY(1px) scale(0.98);
+}
+
+.btn-cyber-outline {
+  background: transparent;
+  border: 1px solid var(--cyan-primary);
+  color: var(--cyan-primary);
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+}
+
+.btn-cyber-outline:hover {
+  background: rgba(0, 245, 255, 0.15);
+  box-shadow: 0 0 25px var(--cyan-glow);
+}
+
+/* Animations */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+@keyframes starTwinkle {
+  0%, 100% { opacity: 0.3; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.2); }
+}
+
+@keyframes scanline {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100%); }
+}
+
+.scanline::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100px;
+  background: linear-gradient(to bottom, transparent, rgba(180, 79, 255, 0.1), transparent);
+  animation: scanline 8s linear infinite;
+  pointer-events: none;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-dark);
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--purple-primary);
+}
+
+/* Typography Overhaul */
+h1 { font-size: clamp(2.5rem, 10vw, 6.5rem); line-height: 0.9; }
+h2 { font-size: clamp(1.8rem, 5vw, 3rem); }
+h3 { font-size: clamp(1.2rem, 2.5vw, 1.8rem); }
+p { font-size: 1.1rem; line-height: 1.8; color: var(--text-muted); }
+.text-xs { font-size: 0.75rem; font-weight: 600; }
+.text-sm { font-size: 0.875rem; }
+
+/* ── SOLANA WALLET MODAL OVERRIDES ──────────────────────── */
+.wallet-adapter-modal-wrapper {
+  background: rgba(10, 11, 18, 0.95) !important;
+  backdrop-filter: blur(20px) !important;
+  border: 1px solid rgba(180, 79, 255, 0.2) !important;
+  border-radius: 40px !important;
+  box-shadow: 0 0 50px rgba(0, 0, 0, 0.8), 0 0 30px rgba(180, 79, 255, 0.1) !important;
+  font-family: 'Orbitron', sans-serif !important;
+  max-width: 440px !important;
+  padding: 40px !important;
+  overflow: hidden !important;
+  position: relative !important;
+}
+
+.wallet-adapter-modal-wrapper::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #b44fff, #00f5ff, transparent);
+}
+
+.wallet-adapter-modal-title {
+  color: white !important;
+  font-weight: 900 !important;
+  font-size: 24px !important;
+  text-transform: uppercase !important;
+  letter-spacing: -0.05em !important;
+  margin-bottom: 32px !important;
+  padding: 0 !important;
+}
+
+.wallet-adapter-modal-button-close {
+  background: rgba(255, 255, 255, 0.05) !important;
+  border-radius: 12px !important;
+  top: 24px !important;
+  right: 24px !important;
+}
+
+.wallet-adapter-modal-button-close:hover {
+  background: rgba(255, 45, 120, 0.1) !important;
+}
+
+.wallet-adapter-modal-list {
+  margin: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 12px !important;
+}
+
+.wallet-adapter-modal-list .wallet-adapter-button {
+  background: rgba(255, 255, 255, 0.03) !important;
+  border: 1px solid rgba(255, 255, 255, 0.05) !important;
+  border-radius: 20px !important;
+  height: 64px !important;
+  padding: 0 24px !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  color: #94a3b8 !important;
+  transition: all 0.3s ease !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+}
+
+.wallet-adapter-modal-list .wallet-adapter-button:hover {
+  background: rgba(180, 79, 255, 0.1) !important;
+  border-color: rgba(180, 79, 255, 0.4) !important;
+  color: white !important;
+  transform: translateX(8px) !important;
+}
+
+.wallet-adapter-modal-list .wallet-adapter-button-active {
+  background: rgba(0, 245, 255, 0.1) !important;
+  border-color: rgba(0, 245, 255, 0.4) !important;
+}
+
+.wallet-adapter-modal-list .wallet-adapter-button img {
+  width: 32px !important;
+  height: 32px !important;
+  margin-right: 16px !important;
+}
+
+.wallet-adapter-modal-overlay {
+  background: rgba(3, 4, 6, 0.85) !important;
+  backdrop-filter: blur(8px) !important;
+}

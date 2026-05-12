@@ -1,0 +1,17 @@
+{
+  "name": "Master Baker",
+  "symbol": "SQA",
+  "description": "Awarded for perfect efficiency in the Baker career simulation. Proof of vocational skill application.",
+  "image": "https://solana-quest-academy.vercel.app/badges/master-baker.png",
+  "external_url": "https://solana-quest-academy.vercel.app/achievements",
+  "attributes": [
+    { "trait_type": "Mission", "value": "Baker's Apprentice" },
+    { "trait_type": "Difficulty", "value": "Novice" },
+    { "trait_type": "XP Reward", "value": "250" },
+    { "trait_type": "Academy", "value": "Finans" }
+  ],
+  "properties": {
+    "files": [{ "uri": "/badges/master-baker.png", "type": "image/png" }],
+    "category": "image"
+  }
+}

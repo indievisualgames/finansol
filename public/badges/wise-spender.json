@@ -1,0 +1,17 @@
+{
+  "name": "Wise Spender",
+  "symbol": "SQA",
+  "description": "Awarded for perfect prioritization of Needs over Wants. Proof of financial discipline.",
+  "image": "https://solana-quest-academy.vercel.app/badges/wise-spender.png",
+  "external_url": "https://solana-quest-academy.vercel.app/achievements",
+  "attributes": [
+    { "trait_type": "Mission", "value": "Need vs. Want" },
+    { "trait_type": "Difficulty", "value": "Novice" },
+    { "trait_type": "XP Reward", "value": "300" },
+    { "trait_type": "Academy", "value": "Finans" }
+  ],
+  "properties": {
+    "files": [{ "uri": "/badges/wise-spender.png", "type": "image/png" }],
+    "category": "image"
+  }
+}

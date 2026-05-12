@@ -1,0 +1,17 @@
+{
+  "name": "Phish Fighter",
+  "symbol": "SQA",
+  "description": "Awarded for successfully detecting all phishing wallet attacks in the Phish Fighter mission. You protect the Solana ecosystem.",
+  "image": "https://solana-quest-academy.vercel.app/badges/phish-fighter.png",
+  "external_url": "https://solana-quest-academy.vercel.app/achievements",
+  "attributes": [
+    { "trait_type": "Mission", "value": "Phish Fighter" },
+    { "trait_type": "Difficulty", "value": "Agent" },
+    { "trait_type": "XP Reward", "value": "200" },
+    { "trait_type": "Academy", "value": "Finans" }
+  ],
+  "properties": {
+    "files": [{ "uri": "/badges/phish-fighter.png", "type": "image/png" }],
+    "category": "image"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Quiz Master",
+  "symbol": "SQA",
+  "description": "Awarded for scoring 100% in the Crypto Safety Sprint. True blockchain knowledge champion.",
+  "image": "https://solana-quest-academy.vercel.app/badges/quiz-master.png",
+  "external_url": "https://solana-quest-academy.vercel.app/achievements",
+  "attributes": [
+    { "trait_type": "Mission", "value": "Quiz Master" },
+    { "trait_type": "Difficulty", "value": "Agent" },
+    { "trait_type": "XP Reward", "value": "250" },
+    { "trait_type": "Academy", "value": "Finans" }
+  ],
+  "properties": {
+    "files": [{ "uri": "/badges/quiz-master.png", "type": "image/png" }],
+    "category": "image"
+  }
+}

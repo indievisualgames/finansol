@@ -1,0 +1,17 @@
+{
+  "name": "Barter Master",
+  "symbol": "SQA",
+  "description": "Awarded for successfully completing the ancient trade circuit without losing any value. Proof of historical economic understanding.",
+  "image": "https://solana-quest-academy.vercel.app/badges/barter-master.png",
+  "external_url": "https://solana-quest-academy.vercel.app/achievements",
+  "attributes": [
+    { "trait_type": "Mission", "value": "The Barter Era" },
+    { "trait_type": "Difficulty", "value": "Rookie" },
+    { "trait_type": "XP Reward", "value": "200" },
+    { "trait_type": "Academy", "value": "Finans" }
+  ],
+  "properties": {
+    "files": [{ "uri": "/badges/barter-master.png", "type": "image/png" }],
+    "category": "image"
+  }
+}

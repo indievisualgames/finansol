@@ -1,0 +1,17 @@
+{
+  "name": "Digital Alchemist",
+  "symbol": "SQA",
+  "description": "Awarded for successfully digitizing physical assets without security leaks. Proof of asset migration proficiency.",
+  "image": "https://solana-quest-academy.vercel.app/badges/digital-alchemist.png",
+  "external_url": "https://solana-quest-academy.vercel.app/achievements",
+  "attributes": [
+    { "trait_type": "Mission", "value": "The Digitizer" },
+    { "trait_type": "Difficulty", "value": "Advanced" },
+    { "trait_type": "XP Reward", "value": "350" },
+    { "trait_type": "Academy", "value": "Finans" }
+  ],
+  "properties": {
+    "files": [{ "uri": "/badges/digital-alchemist.png", "type": "image/png" }],
+    "category": "image"
+  }
+}

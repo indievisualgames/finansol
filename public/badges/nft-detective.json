@@ -1,0 +1,17 @@
+{
+  "name": "NFT Detective",
+  "symbol": "SQA",
+  "description": "Awarded for successfully identifying 3 fake NFTs in the Finans marketplace mission. Proof of blockchain literacy.",
+  "image": "https://solana-quest-academy.vercel.app/badges/nft-detective.png",
+  "external_url": "https://solana-quest-academy.vercel.app/achievements",
+  "attributes": [
+    { "trait_type": "Mission", "value": "NFT Detective" },
+    { "trait_type": "Difficulty", "value": "Rookie" },
+    { "trait_type": "XP Reward", "value": "150" },
+    { "trait_type": "Academy", "value": "Finans" }
+  ],
+  "properties": {
+    "files": [{ "uri": "/badges/nft-detective.png", "type": "image/png" }],
+    "category": "image"
+  }
+}

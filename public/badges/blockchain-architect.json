@@ -1,0 +1,17 @@
+{
+  "name": "Blockchain Architect",
+  "symbol": "SQA",
+  "description": "Awarded for building a secure, immutable chain of transactions. Proof of architectural mastery in web3.",
+  "image": "https://solana-quest-academy.vercel.app/badges/blockchain-architect.png",
+  "external_url": "https://solana-quest-academy.vercel.app/achievements",
+  "attributes": [
+    { "trait_type": "Mission", "value": "Chain of Trust" },
+    { "trait_type": "Difficulty", "value": "Expert" },
+    { "trait_type": "XP Reward", "value": "450" },
+    { "trait_type": "Academy", "value": "Finans" }
+  ],
+  "properties": {
+    "files": [{ "uri": "/badges/blockchain-architect.png", "type": "image/png" }],
+    "category": "image"
+  }
+}
